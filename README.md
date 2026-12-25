@@ -6,6 +6,16 @@ Sanzo Wada'nın *A Dictionary of Color Combinations* (159 renk, 348 kombinasyon)
 - **Tek dokunuşla dışa aktarma:** HEX, CSS değişkenleri (`:root`) ve Canvas PNG kartı.
 - **Çevrimdışı yedek & arşiv:** Ağ yoksa deterministik cihaz içi Wada yedeğine düşer; favoriler (`wada.favorites.v2`) sorgu notu ve tarihle saklanır.
 
+## İndirme (APK / Releases)
+
+Hazır Android APK paketleri repoya binary olarak eklenmez; güncel sürümler **[GitHub Releases](https://github.com/ehekim/wada/releases)** üzerinden indirilir.
+
+## Kurulum & Gizli Anahtar (Secret) Notu
+
+- Yerel web geliştirme için `.env.example` dosyasını `.env` olarak kopyalayıp (isteğe bağlı) `VITE_WORKER_URL` değerini girin.
+- `.env`, `.dev.vars`, `*.apk` ve `*.keystore` dosyaları `.gitignore` kapsamındadır ve hiçbir zaman repoya commit edilmez.
+- `GEMINI_API_KEY` yalnızca Cloudflare Worker secret'ında (`wrangler secret put GEMINI_API_KEY`) saklanır; istemci koduna veya APK içine gömülmez.
+
 ## Frontend & Android (Capacitor)
 
 ```powershell
