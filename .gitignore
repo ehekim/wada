@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# Cloudflare Worker
+.wrangler/
+wada-worker/node_modules/
+wada-worker/.wrangler/
+
+# Secrets & environment files
+.dev.vars
+.env*
+!.env.example
+
+# Binaries & signing
+*.apk
+*.keystore
+
+# OS
+.DS_Store
+Thumbs.db
